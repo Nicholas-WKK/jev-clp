@@ -1,0 +1,15 @@
+# Private evaluation authorization
+
+This material is supplied for company review and authorized Jev Decision Index
+evaluation only. No general open-source license is granted by this release.
+
+Subject to company approval and applicable third-party terms, Jev Decision Index
+maintainers expressly granted repository access may download, execute and make
+technical adaptations needed to reproduce the submitted evaluation, and may
+report aggregate evaluation results. Do not redistribute the supplied source
+code or weights, or use them for unrelated training, commercial deployment or
+other purposes without separate written permission from the rights holder.
+
+Third-party components retain their own licenses; this notice does not replace
+or restrict rights independently granted by those licenses. Repository access
+alone does not authorize public release. Wider release requires separate approval.
